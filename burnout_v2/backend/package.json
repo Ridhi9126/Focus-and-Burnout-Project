@@ -1,0 +1,7 @@
+{
+  "name": "burnout-gateway",
+  "version": "2.0.0",
+  "main": "index.js",
+  "scripts": { "start": "node index.js", "test": "node --test" },
+  "dependencies": { "cors": "^2.8.5", "express": "^4.19.2" }
+}
