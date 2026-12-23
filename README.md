@@ -65,7 +65,4 @@ CLI: `python ml/predict.py --study_hours 6 --sleep_hours 5 --breaks 2 --stress_l
 - Features are self-reported lifestyle proxies; burnout is a multi-dimensional construct (e.g. exhaustion, cynicism, efficacy).
 - Probabilities are not calibrated against real outcomes.
 
-## Next steps
-1. Collect a small, consented, anonymised survey of students with a validated instrument (e.g. a Maslach-style burnout scale) and train on it with the same pipeline.
-2. Add calibration (reliability curve), fairness/subgroup checks, and a drift check for new data.
-3. Deploy (Render/Railway + a Docker image) and add the live link here.
+
