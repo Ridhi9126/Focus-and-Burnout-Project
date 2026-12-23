@@ -13,3 +13,5 @@ postman/
 .postman/
 .venv/
 node_modules/
+
+.pytest_cache/
