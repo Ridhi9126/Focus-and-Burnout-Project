@@ -9,3 +9,7 @@ ml/venv/
 #python cache files
 __pycache__/
 *.pyc
+postman/
+.postman/
+.venv/
+node_modules/
