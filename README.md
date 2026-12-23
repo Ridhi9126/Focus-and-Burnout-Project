@@ -1,5 +1,10 @@
 # Student Burnout Risk Estimator
 
+**Live demo:** https://focus-and-burnout-project.onrender.com
+*(Hosted on a free tier that sleeps when idle, so the first load can take up to a minute. That is normal.)*
+
+![Burnout Risk Estimator screenshot](docs/screenshot.png)
+
 An end-to-end ML project: data generation → leakage-safe evaluation → model serving (FastAPI) → Express gateway → web UI.
 Predicts a student's burnout level (**Low / Medium / High**) from six lifestyle and academic features.
 
