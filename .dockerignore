@@ -1,0 +1,11 @@
+.git
+.venv
+venv
+ml/venv
+node_modules
+backend/node_modules
+postman
+.postman
+__pycache__
+.pytest_cache
+ml/artifacts/burnout_model.joblib
